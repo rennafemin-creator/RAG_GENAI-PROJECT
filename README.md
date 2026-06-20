@@ -1,68 +1,112 @@
-# RAG_GENAI-PROJECT
+# RAG_GENAI_PROJECT
 
-A Retrieval-Augmented Generation (RAG) project for working with local documents and an LLM.
+## Overview
 
-## Project structure
+RAG_GENAI_PROJECT is a Retrieval-Augmented Generation (RAG) application built using Python, LangChain, FAISS, and Google Gemini. The system retrieves relevant information from uploaded documents and generates context-aware responses using a Large Language Model (LLM).
 
-- `app.py` — main application entry point
-- `config.py` — configuration settings
-- `config_validator.py` — validation for configuration values
-- `requirements.txt` — Python dependencies
-- `agents/` — agent implementations
-- `chains/` — chain logic
-- `chunkers/` — document chunking utilities
-- `data/` — sample documents and data files
-- `embeddings/` — embedding 
-## Setupfactory and LLM factory code
-- `loaders/` — document loader utilities
-- `memory/` — memory management utilities
-- `prompts/` — prompt templates
-- `tools/` — custom tool implementations
-- `vectorstore/` — FAISS vector store implementation
+## Features
 
+* Document ingestion and processing
+* Semantic document chunking
+* Vector embeddings generation
+* FAISS-based vector storage and similarity search
+* Retrieval-Augmented Generation (RAG) pipeline
+* Google Gemini integration for response generation
+* Modular and scalable project architecture
 
-1. Create a virtual environment:
-   ```bash
-   python -m venv env
-   ```
-2. Activate the environment:
-   - Windows PowerShell: `env\Scripts\Activate.ps1`
-   - Windows CMD: `env\Scripts\activate.bat`
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Tech Stack
+
+* Python
+* LangChain
+* FAISS
+* Google Gemini
+* Vector Embeddings
+* Retrieval-Augmented Generation (RAG)
+
+## Project Structure
+
+```text
+RAG_GENAI_PROJECT/
+│
+├── agents/
+├── chains/
+├── chunkers/
+├── embeddings/
+├── loaders/
+├── memory/
+├── prompts/
+├── tools/
+├── vectorstore/
+│
+├── app.py
+├── config.py
+├── config_validator.py
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/rennafemin-creator/RAG_GENAI-PROJECT.git
+cd RAG_GENAI-PROJECT
+```
+
+2. Create a virtual environment
+
+```bash
+python -m venv env
+```
+
+3. Activate the environment
+
+Windows PowerShell:
+
+```bash
+env\Scripts\Activate.ps1
+```
+
+Windows CMD:
+
+```bash
+env\Scripts\activate.bat
+```
+
+4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Configuration
+
+Create a `.env` file and add the required API keys:
+
+```env
+GOOGLE_API_KEY=your_api_key
+OPENAI_API_KEY=your_api_key
+```
 
 ## Usage
 
-1. Set any required environment variables or configuration values used by `config.py`.
-2. Run the application:
-   ```bash
-   python app.py
-   ```
+Run the application:
 
-## GitHub publishing
+```bash
+python app.py
+```
 
-1. Initialize git:
-   ```bash
-   git init
-   ```
-2. Add files:
-   ```bash
-   git add .
-   ```
-3. Commit:
-   ```bash
-   git commit -m "Initial project upload"
-   ```
-4. Add GitHub remote and push:
-   ```bash
-   git remote add origin https://github.com/<your-username>/<repo-name>.git
-   git branch -M main
-   git push -u origin main
-   ```
+## Future Enhancements
 
-## Notes
+* Multi-document support
+* Conversation memory
+* Web-based user interface
+* Advanced retrieval strategies
+* Support for additional LLM providers
 
-- Do not include the `env/` folder or any local environment files.
-- The `.gitignore` file already excludes the local virtual environment and cache files.
+## Author
+
+Renna Femin
+B.Tech Computer Science (2025)
+Data Science & AI Enthusiast
